@@ -10,3 +10,7 @@
     A lightweight Rust service that lets any HTTP-capable client offload fetch or compute jobs to an async execution layer. Agents written in Python, Node, shell scripts, or LLM tool wrappers can submit work, receive a job ID, and poll for completion while the relay handles concurrency, worker dispatch, and result tracking.
 4. [tokengate](https://github.com/dattgoswami/tokengate)
     The internal usage metering and billing layer that sits beside your LLM application. Your app still calls Anthropic or OpenAI directly, then reports token usage to tokengate so you can answer the operational questions that matter: who used what, how much did it cost, and what should we bill or charge back?
+   
+---
+5. [ferrum-mcp](https://github.com/dattgoswami/ferrum-mcp) 
+    Production-grade Rust MCP server that gives AI agents (Claude, LangGraph) real-time access to crypto prices, DeFi yield/risk analytics, Solana wallet positions, and semantic memory — over stdio or HTTP.
