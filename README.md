@@ -14,3 +14,8 @@
 ---
 5. [ferrum-mcp](https://github.com/dattgoswami/ferrum-mcp) 
     Production-grade Rust MCP server that gives AI agents (Claude, LangGraph) real-time access to crypto prices, DeFi yield/risk analytics, Solana wallet positions, and semantic memory — over stdio or HTTP.
+6. [svm-l2](https://github.com/dattgoswami/svm-l2) SVM-based Layer 2 optimistic rollup using Agave 2.3.x (TransactionBatchProcessor) as the off-chain execution engine, Solana L1 for settlement commitments, and Celestia (mocked) for data availability. POC.
+---
+7. [ferrum-gateway](https://github.com/dattgoswami/ferrum-gateway) A standalone service gateway for HTTP, LLM, MCP, and agent traffic, with routing, auth, limits, streaming, observability, token budgets, and tool policy built in.
+8. [secure-agent-runner](https://github.com/dattgoswami/secure-agent-runner) Standalone execution plane for coding agents: policy-checked commands, workspace snapshots, capped output/artifacts, replayable results, local backend today, Firecracker-ready design.
+9. [ap2-rust](https://github.com/dattgoswami/ap2-rust) Production-shape Rust implementation of Agent Payments Protocol (AP2): canonical mandates, SD-JWT/dSD-JWT chains, JOSE crypto, A2A helpers, constraint verification, reference actors, and CLI demos.
